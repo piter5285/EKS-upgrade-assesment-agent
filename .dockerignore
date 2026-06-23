@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.env
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Docs / misc
+readme.md
+*.md
+.dockerignore
+
+# Local AWS / kube credentials — never bake into the image
+.aws/
+.kube/
